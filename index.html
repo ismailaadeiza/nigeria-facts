@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fun facts about the states in Nigeria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <div id="left">
+            <h2>Type a state or click from the <br> available state</h2>
+            <form action="" onsubmit="return false">
+                <textarea name="screen" id="screen" cols="30" rows="10" readonly></textarea><br>
+
+                <input type="text" id="state" placeholder="Type your state here">
+
+                <input type="button" id="button" value="Explore" onclick="calc()"><br>
+                <p>States Explored: <span id="counter">0</span></p>
+                <p>Recent Serches:</p>
+                <ul id="history"></ul>
+            </form>
+        </div>
+        <h2>Available States</h2>
+        <div id="statesList"></div>
+    </div>
+    
+    <script lang="javascript" type="text/javascript" src="script.js"></script>
+</body>
+</html>

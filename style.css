@@ -1,0 +1,83 @@
+body{
+    background-color: rgb(247, 237, 226);
+}
+
+#app{
+    width: 730px;
+    background-color: rgb(250, 201, 140);
+    text-align: center;
+    margin: auto;
+    padding: 20px;
+    margin-top: 60px;
+    border: 3px solid rgb(233, 194, 24);
+    border-radius: 40px;
+    height: 500px;
+}
+
+input{
+    width: 210px;
+    height: 25px;
+    background-color: rgb(247, 237, 226);
+    font-size: 15px;
+    border: none;
+    border-radius: 8px;
+   
+}
+
+#button{
+    width: 80px;
+    height: 25px;
+    border-radius: 8px;
+    background-color: rgb(233, 194, 24);
+    color: white;
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+}
+
+textarea{
+    font-size: 20px;
+    resize: none;
+    width: 300px;
+    box-sizing: border-box;
+    background-color: rgb(247, 237, 226);
+    margin-bottom: 0px;
+}
+
+.north-central {background-color: rgba(130, 247, 130, 0.6);}
+.north-east {background-color: rgba(178, 143, 221, 0.6);}
+.north-west {background-color: rgba(124, 230, 238, 0.6);}
+.south-east {background-color: rgba(253, 103, 115, 0.6);}
+.south-south {background-color: rgba(241, 232, 97, 0.6);}
+.south-west {background-color: rgba(107, 74, 255, 0.6);}
+
+#statesList span{
+    display: inline-block;
+    background-color: white;
+    padding: 5px 10px;
+    margin: 3px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#statesList{
+    width: 300px;
+    background-color: rgb(250, 201, 140);
+    text-align: center;
+    margin: auto;
+    padding: 20px;
+    margin-top: 10px;
+    border: 3px solid rgb(233, 194, 24);
+    border-radius: 40px;
+    float: right;
+} 
+
+#left{
+    float: left;
+    padding: 10px;
+    border-radius: 20px;
+    padding-bottom: 0px;
+    padding-top: 0px;
+}
+
